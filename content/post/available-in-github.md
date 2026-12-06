@@ -1,12 +1,14 @@
 ---
-title: "Available in Github"
+title: Available in Github
 date: 2021-01-02T20:07:19+02:00
 draft: false
-description: "Koodaacraft blog now available to edit in github..."
-image: "img/ranch.png"
+description: Koodaacraft blog now available to edit in github...
+image: img/ranch.png
 tags:
     - Tips
     - Meta
+categories:
+    - News
 ---
 Koodaacraft blog now available to edit in github...
 <!--more-->
@@ -24,7 +26,7 @@ pushing this site content, sources if you will, to github was not a big hurdle.
 
 In addition we've now set up github actions to automate deployments. When ever content is pushed to the main branch
 it triggers a build that updated the site with the latest changes. This enables community to contribute by
-either proposing new content or fixing mistakes in old :) 
+either proposing new content or fixing mistakes in old 😊
 
 ## So where is it?
 

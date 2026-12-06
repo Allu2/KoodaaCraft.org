@@ -1,12 +1,14 @@
 ---
-title: "October News"
+title: October News
 date: 2022-10-10T18:28:49+03:00
 draft: false
-description: "It's been a while since the web site was updated..."
-image: "img/cover.jpg"
+description: It's been a while since the web site was updated...
+image: img/cover.jpg
 tags:
     - News
     - Changelog
+categories:
+    - News
 ---
 
 It's been a while since the web site was updated...

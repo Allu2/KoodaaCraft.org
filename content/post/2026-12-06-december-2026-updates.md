@@ -4,9 +4,12 @@ description: ""
 date: 2026-12-06T16:29:41.040Z
 preview: ""
 draft: false
-image: "img/cover.jpg"
-tags: []
-categories: []
+image: img/cover.jpg
+tags:
+    - News
+    - Changelog
+categories:
+    - News
 ---
 
 Welcome to the December update for our Minecraft server!

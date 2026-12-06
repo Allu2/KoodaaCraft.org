@@ -1,10 +1,12 @@
 ---
 title: KoodaaCraft's New Homepage
-date: "2019-07-12"
-url: "/FIRST"
+date: 2019-07-12
+url: /FIRST
 description: "Koodaacraft's home page just got an update! :) "
-image: "img/old_site.png"
+image: img/old_site.png
 tags:
+    - News
+categories:
     - News
 ---
 

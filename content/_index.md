@@ -1,6 +1,6 @@
 ---
 title: KoodaaCraft - A Minecraft Server
-subtitle: "Join us at KoodaaCraft.org (server version: 1.21.5)"
+subtitle: "Join us at KoodaaCraft.org (server version: 26.3)"
 author: Allyoutoo
 image: img/cover.jpg
 thumbnail: img/cover.jpg

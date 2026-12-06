@@ -1,11 +1,13 @@
 ---
-title: "Updated to Minecraft 1.14.4"
+title: Updated to Minecraft 1.14.4
 date: 2019-07-20T11:41:35+03:00
 draft: false
-description: "Server updated to 1.14.4"
-image: "img/cover.jpg"
+description: Server updated to 1.14.4
+image: img/cover.jpg
 tags:
     - Changelog
+    - News
+categories:
     - News
 ---
 Announicing server update for 1\.14\.4! Well the title says it all but feel free to read further
