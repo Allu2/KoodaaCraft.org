@@ -12,7 +12,7 @@ categories: []
 Welcome to the December update for our Minecraft server!
 
 We've recently updated to **Minecraft 26.3**, though website has been bit neglegted recently, I'm hoping to change that again.
-
+<!--more-->
 
 ### Server Updates
 
